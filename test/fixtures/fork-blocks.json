@@ -1,0 +1,20 @@
+{
+  "_note": "Pinned Base blocks for fork tests (test sprint F2.0). Refresh monthly and before every freeze; read by test/utils/BaseFork.sol. Ages are latestRoundData age at the block (9 feeds: 8 stocks, then ETH/USD). Base blocks are ~200 ms (5 per second) as of 2026-11.",
+  "default": 64338124,
+  "_default": "Mon 2026-11-30 17:00:00 UTC, market open, every feed < 1 h old (10..3358 s)",
+  "weekend": 63906124,
+  "_weekend": "Sun 2026-11-29 17:00:00 UTC, stock feeds 46-48 h old (stale past STOCK_FEED_MAX_AGE 26 h), ETH/USD 223 s",
+  "thanksgiving": 62610124,
+  "_thanksgiving": "Thu 2026-11-26 17:00:00 UTC (US holiday), stock feeds 16-22 h old (still < 26 h), ETH/USD 528 s",
+  "halfday": 63078124,
+  "_halfday": "Fri 2026-11-27 19:00:00 UTC (after the 13:00 ET early close), stock feeds 140..13331 s old",
+  "legGas": [
+    58290124,
+    59586124,
+    61314124,
+    62178124,
+    64338124,
+    64770124
+  ],
+  "_legGas": "F2.3 LEG_GAS sample: weekdays 17:00 UTC (Mon 11-16, Thu 11-19, Mon 11-23, Wed 11-25, Mon 11-30, Tue 12-01)"
+}

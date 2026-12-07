@@ -1,0 +1,120 @@
+{
+  "_comment": "Per-token mint split (Redeemer._credit, P32: no mint R3): net = per*backingBps/1e4 stays with the NFT, creator = per - net (stock units, 8 decimals). Asserted by contracts/test/unit/RedeemerStock.t.sol, the Yolko source repository (lib/create mintSplit) and scripts/sim/economics.ts. Computed in Python, not from the contract.",
+  "count": 19,
+  "cases": [
+    {
+      "per": 50000000,
+      "backingBps": 5000,
+      "net": 25000000,
+      "creator": 25000000
+    },
+    {
+      "per": 128000,
+      "backingBps": 5000,
+      "net": 64000,
+      "creator": 64000
+    },
+    {
+      "per": 200,
+      "backingBps": 5000,
+      "net": 100,
+      "creator": 100
+    },
+    {
+      "per": 12345679,
+      "backingBps": 3333,
+      "net": 4114814,
+      "creator": 8230865
+    },
+    {
+      "per": 100000000,
+      "backingBps": 10000,
+      "net": 100000000,
+      "creator": 0
+    },
+    {
+      "per": 100000000,
+      "backingBps": 0,
+      "net": 0,
+      "creator": 100000000
+    },
+    {
+      "per": 99999999,
+      "backingBps": 7777,
+      "net": 77769999,
+      "creator": 22230000
+    },
+    {
+      "per": 1,
+      "backingBps": 0,
+      "net": 0,
+      "creator": 1
+    },
+    {
+      "per": 1234567890123,
+      "backingBps": 2500,
+      "net": 308641972530,
+      "creator": 925925917593
+    },
+    {
+      "per": 5666666,
+      "backingBps": 5000,
+      "net": 2833333,
+      "creator": 2833333
+    },
+    {
+      "per": 128000,
+      "backingBps": 1000,
+      "net": 12800,
+      "creator": 115200
+    },
+    {
+      "per": 40,
+      "backingBps": 5000,
+      "net": 20,
+      "creator": 20
+    },
+    {
+      "per": 99999999,
+      "backingBps": 10000,
+      "net": 99999999,
+      "creator": 0
+    },
+    {
+      "per": 7777777,
+      "backingBps": 0,
+      "net": 0,
+      "creator": 7777777
+    },
+    {
+      "per": 1,
+      "backingBps": 10000,
+      "net": 1,
+      "creator": 0
+    },
+    {
+      "per": 1,
+      "backingBps": 9999,
+      "net": 0,
+      "creator": 1
+    },
+    {
+      "per": 3,
+      "backingBps": 3333,
+      "net": 0,
+      "creator": 3
+    },
+    {
+      "per": 999,
+      "backingBps": 3333,
+      "net": 332,
+      "creator": 667
+    },
+    {
+      "per": 1000000000000000000,
+      "backingBps": 5000,
+      "net": 500000000000000000,
+      "creator": 500000000000000000
+    }
+  ]
+}

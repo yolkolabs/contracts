@@ -1,0 +1,39 @@
+{
+  "_comment": "L0 Zora 1155 set (D9). reference = Zora's live Base deploy used as the bytecode reference; read from the live factory 2026-11-17. Sources and compiler settings are taken from Sourcify for that address, never from our checkout.",
+  "chainId": 8453,
+  "contracts": {
+    "ProtocolRewards": {
+      "reference": "0x7777777F279eba3d3Ad8F4E708545291A6fDBA8B"
+    },
+    "UpgradeGate": {
+      "reference": "0xbC50029836A59A4E5e1Bb8988272F46ebA0F9900"
+    },
+    "FixedPriceSaleStrategy": {
+      "reference": "0x04E2516A2c207E84a1839755675dfd8eF6302F0a"
+    },
+    "MerkleMintSaleStrategy": {
+      "reference": "0xf48172CA3B6068B20eE4917Eb27b5472f1f272C7"
+    },
+    "RedeemMinterFactory": {
+      "reference": "0x78964965cF77850224513a367f899435C5B69174"
+    },
+    "DelegatedTokenCreation": {
+      "reference": "0xa0E764Da3ed61417ACa0344610221744D6Ad60d1"
+    },
+    "Zora1155Impl": {
+      "reference": "0x5Eb5bABCEFEa846b220C82f222F00Df95934F5f0"
+    },
+    "Zora1155FactoryImpl": {
+      "reference": "0x97898683c6950a986911fdfFEa12739bad5D2581"
+    },
+    "Zora1155FactoryProxy": {
+      "reference": "0x777777C338d93e2C7adf08D102d45CA7CC4Ed021"
+    },
+    "PremintExecutorImpl": {
+      "reference": "0xDfB3D291bA493e7a3c835F0EdBa0B1B52979609A"
+    },
+    "PremintExecutorProxy": {
+      "reference": "0x7777773606e7e46C8Ba8B98C08f5cD218e31d340"
+    }
+  }
+}

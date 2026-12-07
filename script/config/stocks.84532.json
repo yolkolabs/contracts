@@ -1,0 +1,70 @@
+{
+  "_comment": "Base Sepolia stack 2 (test sprint F3, S52): 8 mock stocks with adjustable mock feeds, deployed by scripts/sepolia/stack2-deploy.sh. User decision 2026-12-02 (F7): the candidate list follows addresses[84532] (stack 2 only). Not Tier A B20s; mainnet is stocks.8453.json.",
+  "chainId": 84532,
+  "stocks": [
+    {
+      "symbol": "AAPLc",
+      "token": "0x13E4e9EB6dAbC4C5b2236c4a8F44850Cb4D27093",
+      "feed": "0x441fB5950dDdf565fea1303e7a72F7dB5E493e17",
+      "tier": 1,
+      "maxSlippageBps": 100,
+      "maxClaimUSDC": "340282366920938463463374607431768211455"
+    },
+    {
+      "symbol": "ANTc",
+      "token": "0x303bbd35b24B6acd026d9B0aCE1E399dAE9f1D9C",
+      "feed": "0x26aE86EE22d5AAB4D8374d91B7E689F6773d466e",
+      "tier": 1,
+      "maxSlippageBps": 100,
+      "maxClaimUSDC": "340282366920938463463374607431768211455"
+    },
+    {
+      "symbol": "GOOGLc",
+      "token": "0x3A8eF6c719352864568220535f36a58320A23E2D",
+      "feed": "0x91207EcaD9b111CB42D2205F7787B98C943A4be2",
+      "tier": 1,
+      "maxSlippageBps": 100,
+      "maxClaimUSDC": "340282366920938463463374607431768211455"
+    },
+    {
+      "symbol": "METAc",
+      "token": "0x91e5F5cBba6e342A81403280E2B773D8cf315ffa",
+      "feed": "0x6fE366ffDe5CBED6e1a296d9A3C74D445FD6e85c",
+      "tier": 1,
+      "maxSlippageBps": 100,
+      "maxClaimUSDC": "340282366920938463463374607431768211455"
+    },
+    {
+      "symbol": "MSFTc",
+      "token": "0x4C0e7982001711cDa6eD7Cb066e4c666f13Dd7bc",
+      "feed": "0xc5DCa469a4E24b55b012F06E3798d4db5bfea28b",
+      "tier": 1,
+      "maxSlippageBps": 100,
+      "maxClaimUSDC": "340282366920938463463374607431768211455"
+    },
+    {
+      "symbol": "NVDAc",
+      "token": "0xDBAAba9F5Fc4Ce1f00eae935cd8D1DB34f31c116",
+      "feed": "0x870Af9f22B23143751e76865A3e9561B5514E443",
+      "tier": 1,
+      "maxSlippageBps": 100,
+      "maxClaimUSDC": "340282366920938463463374607431768211455"
+    },
+    {
+      "symbol": "SNDKc",
+      "token": "0xA08eE0D17fd347b78647a9FFbec660B79361E24C",
+      "feed": "0xb07DfAd1A1a1273F1d7fE0aCd27054473A53F901",
+      "tier": 1,
+      "maxSlippageBps": 100,
+      "maxClaimUSDC": "340282366920938463463374607431768211455"
+    },
+    {
+      "symbol": "SPCXc",
+      "token": "0x9d9f2bA06aD04c60a1837f273C4Ab974b09690f2",
+      "feed": "0x5CBA0D6af3d9242E7de9B1ad2AdF493CE2443Dc4",
+      "tier": 1,
+      "maxSlippageBps": 100,
+      "maxClaimUSDC": "340282366920938463463374607431768211455"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "chainId": 8453,
+  "network": "Base mainnet",
+  "deployedAt": "2026-12-07",
+  "sourceRelease": "v1.0.0",
+  "startBlock": 67331744,
+  "deployer": "0x86ee3a47a3e52078fCa0745DfFAC9a5cdFe8E78A",
+  "treasury": {
+    "address": "0xa11a4446Bc829275C8a50C97725ebB0E532b48B8",
+    "kind": "Safe 1.5.0, 2 owners, threshold 2",
+    "note": "Immutable in YolkoMinter.treasury and Redeemer.feeSink; also Redeemer.airdropAdmin and YolkoMinter.feeWaiverAdmin."
+  },
+  "contracts": {
+    "ProtocolRewards": { "address": "0xF49253453eB09d589B7d54Ac30546d149f5A409A", "block": 67331744, "tx": "0x09bec0fb5859a53bc1369284a16d37b23f6aae7074067b18618eb608c5045668", "source": "l0 (Zora, unchanged)" },
+    "YolkoRegistry": { "address": "0x7b07B5200BE3EF74d76148671a8593961Db7A73B", "block": 67331748, "tx": "0x69d2cb6ded93b16e360672c568a1b7fd79d9069c5647a81c7a0c3aa4b7aa6d80", "source": "src/YolkoRegistry.sol" },
+    "Redeemer": { "address": "0xAA90A8571D86B7f2Db8abeb90D72E59C34558639", "block": 67331752, "tx": "0x3c353873b5276247f2f172ea2aefb334154da058f494188a5b286775572a3529", "source": "src/Redeemer.sol" },
+    "RedeemerWallet (implementation, created by Redeemer)": { "address": "0xad34C56B571aD67907C5451f096e114F168f6E5b", "block": 67331752, "tx": "0x3c353873b5276247f2f172ea2aefb334154da058f494188a5b286775572a3529", "source": "src/RedeemerWallet.sol" },
+    "StockConverter (created by Redeemer)": { "address": "0x9403F50460286d7Ca009EFE7Eeac3de723528294", "block": 67331752, "tx": "0x3c353873b5276247f2f172ea2aefb334154da058f494188a5b286775572a3529", "source": "src/StockConverter.sol" },
+    "YolkoDrop (implementation; every collection is an EIP-1167 clone of it)": { "address": "0xceA107663dAC3845A0B6Bd352D1Bf97eE376741b", "block": 67331758, "tx": "0x7792dbae24502f35a3561467e70762a4055e0a8506f219539f7d39a4be852166", "source": "src/YolkoDrop.sol" },
+    "YolkoMinter": { "address": "0x452CB3D0322804DFbd4A093CC783C87FE591465e", "block": 67331762, "tx": "0x0c53943f9f51cecc5b2c2defe2da7f9edb3f31f3f040d908f4cf53e39d4a9393", "source": "src/YolkoMinter.sol" },
+    "DropController": { "address": "0x2A826bF19Ced1DF8c2fe065FFd4AD99A6c7252c2", "block": 67331767, "tx": "0x02bf53d3a140ce0a90ac013e49a63a8f1447a2bc498fdaee27c0062314ccb48e", "source": "src/DropController.sol" }
+  },
+  "verification": "Sourcify exact match for the seven Yolko contracts. Run scripts/verify-deployed-bytecode.mts to compare the deployed code with a local build."
+}

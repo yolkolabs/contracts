@@ -1,0 +1,6 @@
+{
+  "chainId": 31337,
+  "stocks": [
+    { "symbol": "AAAc", "token": "0x00000000000000000000000000000000000A0001", "feed": "0x00000000000000000000000000000000000F0001", "tier": 1, "maxSlippageBps": 150, "maxClaimUSDC": "0" }
+  ]
+}

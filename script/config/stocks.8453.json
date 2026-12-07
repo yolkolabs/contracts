@@ -1,0 +1,21 @@
+{
+  "_comment": "Tier A allowlist (D34 v1). token: docs/research/b20-liquidity-2026-11-14.csv, feed: (internal doc) (8 decimals); ANTc added 2026-11-21: (internal doc) maxSlippageBps and maxClaimUSDC (USDC, 6 decimals, decimal string) are policy values: 0 = unset; maxSlippageBps = 100 (user decision 2026-11-19, P6 in (internal doc)); maxClaimUSDC = uint128 max, i.e. no cap (user decision 2026-11-19: above a cap a token never converts, the feed floor already bounds price; owner can lower it with setStock), DeployV1 and apply-allowlist.sh refuse to run until every entry is filled. 2026-12-07: AMZNc, NFLXc, ORCLc, CRCLc, TSLAc (Coinbase TSLA 24/5 feed, not the 24/7 one), MSTRc, PLTRc added by user decision; liquidity by Aerodrome CL depth, not the 500 K$ TVL rule: (internal doc) List kept alphabetical.",
+  "chainId": 8453,
+  "stocks": [
+    { "symbol": "AAPLc", "token": "0xb200000000000000000000C2e324d24d7eEcd1fb", "feed": "0x787f13dEa48Db0897CbCDD985de77809D837F988", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "AMZNc", "token": "0xb200000000000000000000d9192b6B456483C2E8", "feed": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "ANTc", "token": "0xb20000000000000000000016e38FD364d271Ba28", "feed": "0xeEDc7412E991a3F2BD693eb2aC7fB0F27d4660dA", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "CRCLc", "token": "0xB20000000000000000000019f6E7C675b73C2e4D", "feed": "0x0231cF2635D1E17bB5c2462cc7504Ba1fBd61f33", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "GOOGLc", "token": "0xb2000000000000000000002D0BA3164cc74f58B7", "feed": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "METAc", "token": "0xb2000000000000000000008bC8786B856E61707C", "feed": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "MSFTc", "token": "0xB200000000000000000000Ab99cFa739E253872B", "feed": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "MSTRc", "token": "0xb2000000000000000000004884b426556b92883d", "feed": "0xB3cE282CD188b35DA0E38D8Bc7d58e33173D202a", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "NFLXc", "token": "0xb20000000000000000000058B8c947e44011dFE6", "feed": "0x47B87f45bD4b579c39384BfDEc9B22aF43946E23", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "NVDAc", "token": "0xb20000000000000000000078ee7ce2fE4908108C", "feed": "0x04689a41629776563E6822F76f2e57D148d28513", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "ORCLc", "token": "0xb200000000000000000000347AFbA223D7B6b63C", "feed": "0xA38eE6B67F266FdAcAcf7555226C792c75104687", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "PLTRc", "token": "0xb2000000000000000000007d16372840dF4dAbbe", "feed": "0xe4A7ae370fbaed5B05F9bA1af56D2B5E10c8A0a5", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "SNDKc", "token": "0xb200000000000000000000397293Cb8cda9a10c5", "feed": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "SPCXc", "token": "0xb2000000000000000000007b9fcbd005511aCBd5", "feed": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" },
+    { "symbol": "TSLAc", "token": "0xb2000000000000000000001e800a7f5189430cD0", "feed": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4", "tier": 1, "maxSlippageBps": 100, "maxClaimUSDC": "340282366920938463463374607431768211455" }
+  ]
+}
