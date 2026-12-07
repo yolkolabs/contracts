@@ -15,5 +15,5 @@ jobs:
       - uses: foundry-rs/foundry-toolchain@v1
       - name: Build (via-IR, as deployed)
         run: forge build --sizes
-      - name: Unit and invariant tests (fork tests are skipped: they need BASE_RPC_URL)
+      - name: "Unit and invariant tests (fork tests need BASE_FORK and an archive RPC, so they are left out)"
         run: forge test --no-match-path 'test/fork/*'
