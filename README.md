@@ -62,6 +62,7 @@ Every line must end in `body_equal=true`. A legacy (non via-IR) build does not m
 ## Notes
 
 - Tags and references in code comments (`D91`, `P35`, `S42`, `PRD §…`, `packages/sdk/…`) point to internal design notes and code that are not published; `src/` is kept byte-identical to what was deployed, so its comments are not edited.
+- **Release numbers belong to this repository, not to the contracts.** The deployed contracts are "Base v1" and do not change: every release of this repository (v1.0.0, v1.0.1, v1.0.2, …) carries the same `src/` as deployed on 2026-12-07. Use the latest release; v1.0.0 and v1.0.1 are marked superseded because of packaging mistakes (missing `l0/out/`, an invalid CI file), not because the contracts changed.
 - Not every contract of the team's repository is here: only what is deployed on mainnet.
 - This repository is a mirror of Yolko's private source repository, published at each release; the release commit message carries the source commit. Issues and pull requests are welcome; accepted changes are carried into the source repository (see [CONTRIBUTING](https://github.com/yolkolabs/.github/blob/main/CONTRIBUTING.md)). Report vulnerabilities as in [SECURITY](https://github.com/yolkolabs/.github/blob/main/SECURITY.md).
 - Documentation: [yolko.xyz/protocol](https://yolko.xyz/protocol), [yolko.xyz/developers](https://yolko.xyz/developers).
