@@ -17,7 +17,7 @@ The smart contracts of [Yolko](https://yolko.xyz): NFT collections on Base where
 | RedeemerWallet (implementation) | [`0xad34C56B571aD67907C5451f096e114F168f6E5b`](https://basescan.org/address/0xad34C56B571aD67907C5451f096e114F168f6E5b#code) |
 | ProtocolRewards (Zora, unchanged) | [`0xF49253453eB09d589B7d54Ac30546d149f5A409A`](https://basescan.org/address/0xF49253453eB09d589B7d54Ac30546d149f5A409A#code) |
 
-Blocks and creation transactions are in [`deployments/8453.json`](deployments/8453.json). Sourcify reports an exact match for the seven Yolko contracts (checked 2026-12-08); the Basescan links above show the verified source there. What each role can and cannot do, and the guarantees of the contracts, are in [`docs/INVARIANTS.md`](docs/INVARIANTS.md).
+Blocks and creation transactions are in [`deployments/8453.json`](deployments/8453.json). All seven Yolko contracts are verified on Basescan and Sourcify (Sourcify: exact match; both checked 2026-12-08). What each role can and cannot do, and the guarantees of the contracts, are in [`docs/INVARIANTS.md`](docs/INVARIANTS.md).
 
 ## Layout
 

@@ -20,5 +20,5 @@
     "YolkoMinter": { "address": "0x452CB3D0322804DFbd4A093CC783C87FE591465e", "block": 67331762, "tx": "0x0c53943f9f51cecc5b2c2defe2da7f9edb3f31f3f040d908f4cf53e39d4a9393", "source": "src/YolkoMinter.sol" },
     "DropController": { "address": "0x2A826bF19Ced1DF8c2fe065FFd4AD99A6c7252c2", "block": 67331767, "tx": "0x02bf53d3a140ce0a90ac013e49a63a8f1447a2bc498fdaee27c0062314ccb48e", "source": "src/DropController.sol" }
   },
-  "verification": "Sourcify exact match for the seven Yolko contracts. Run scripts/verify-deployed-bytecode.mts to compare the deployed code with a local build."
+  "verification": "The seven Yolko contracts are verified on Basescan and on Sourcify (exact match), checked 2026-12-08. Run scripts/verify-deployed-bytecode.mts to compare the deployed code with a local build."
 }
