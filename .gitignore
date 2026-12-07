@@ -1,6 +1,6 @@
-out/
-cache/
-broadcast/
+/out/
+/cache/
+/broadcast/
 node_modules/
 .env
 .env.*
