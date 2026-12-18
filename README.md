@@ -16,8 +16,11 @@ The smart contracts of [Yolko](https://yolko.xyz): NFT collections on Base where
 | StockConverter | [`0x9403F50460286d7Ca009EFE7Eeac3de723528294`](https://basescan.org/address/0x9403F50460286d7Ca009EFE7Eeac3de723528294#code) |
 | RedeemerWallet (implementation) | [`0xad34C56B571aD67907C5451f096e114F168f6E5b`](https://basescan.org/address/0xad34C56B571aD67907C5451f096e114F168f6E5b#code) |
 | ProtocolRewards (Zora, unchanged) | [`0xF49253453eB09d589B7d54Ac30546d149f5A409A`](https://basescan.org/address/0xF49253453eB09d589B7d54Ac30546d149f5A409A#code) |
+| YolkoBuyback | [`0x6c703Db2120aF5992eADAA5C5889FDC511dFABd3`](https://basescan.org/address/0x6c703Db2120aF5992eADAA5C5889FDC511dFABd3#code) |
 
-Blocks and creation transactions are in [`deployments/8453.json`](deployments/8453.json). All seven Yolko contracts are verified on Basescan and Sourcify (Sourcify: exact match; both checked 2026-12-08). What each role can and cannot do, and the guarantees of the contracts, are in [`docs/INVARIANTS.md`](docs/INVARIANTS.md).
+Blocks and creation transactions are in [`deployments/8453.json`](deployments/8453.json). The seven original Yolko contracts are verified on Basescan and Sourcify (exact match, checked 2026-12-08). See [`docs/INVARIANTS.md`](docs/INVARIANTS.md) for contract roles and guarantees.
+
+YolkoBuyback launched separately at Base block 72,013,336. It receives the Yolko marketplace fee of 1% in USDC and can receive the Treasury's forwarded share of royalties. The Treasury Safe owns the contract and can recover tokens. Its designated keeper can spend up to 1,000 USDC per buyback with at least one hour between buybacks. Each successful buyback sends the purchased YOLKO to the burn address.
 
 ## Layout
 
@@ -54,7 +57,8 @@ npx tsx scripts/verify-deployed-bytecode.mts --rpc https://mainnet.base.org \
   YolkoDrop=0xceA107663dAC3845A0B6Bd352D1Bf97eE376741b \
   YolkoMinter=0x452CB3D0322804DFbd4A093CC783C87FE591465e \
   DropController=0x2A826bF19Ced1DF8c2fe065FFd4AD99A6c7252c2 \
-  RedeemerWallet=0xad34C56B571aD67907C5451f096e114F168f6E5b
+  RedeemerWallet=0xad34C56B571aD67907C5451f096e114F168f6E5b \
+  YolkoBuyback=0x6c703Db2120aF5992eADAA5C5889FDC511dFABd3
 ```
 
 Every line must end in `body_equal=true`. A legacy (non via-IR) build does not match.
@@ -62,7 +66,7 @@ Every line must end in `body_equal=true`. A legacy (non via-IR) build does not m
 ## Notes
 
 - Tags and references in code comments (`D91`, `P35`, `S42`, `PRD §…`, `packages/sdk/…`) point to internal design notes and code that are not published; `src/` is kept byte-identical to what was deployed, so its comments are not edited.
-- **Release numbers belong to this repository, not to the contracts.** The deployed contracts are "Base v1" and do not change: every release of this repository (v1.0.0, v1.0.1, v1.0.2, …) carries the same `src/` as deployed on 2026-12-07. Use the latest release; v1.0.0 and v1.0.1 are marked superseded because of packaging mistakes (missing `l0/out/`, an invalid CI file), not because the contracts changed.
+- **Release numbers belong to this repository.** The Base v1 stack was deployed on 2026-12-07 and the separate Buyback contract was deployed on 2026-12-18. Use the latest release. v1.0.0 and v1.0.1 were superseded to correct packaging.
 - Not every contract of the team's repository is here: only what is deployed on mainnet.
 - This repository is a mirror of Yolko's private source repository, published at each release; the release commit message carries the source commit. Issues and pull requests are welcome; accepted changes are carried into the source repository (see [CONTRIBUTING](https://github.com/yolkolabs/.github/blob/main/CONTRIBUTING.md)). Report vulnerabilities as in [SECURITY](https://github.com/yolkolabs/.github/blob/main/SECURITY.md).
 - Documentation: [yolko.xyz/protocol](https://yolko.xyz/protocol), [yolko.xyz/developers](https://yolko.xyz/developers).
